@@ -4,5 +4,5 @@
 - Continued to work on the website
 - The index looks good with a cool button just need to figure out how to make the background an interchanging image
 
-## Image of index
+## Image of Index so far
 
