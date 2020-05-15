@@ -10,4 +10,4 @@
 
 ## Image of Home page so far
 
-![file:///Users/ivan.lee/Desktop/index.png]
+![no image here]()
