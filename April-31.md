@@ -10,4 +10,4 @@
 
 ## Image of Home page so far
 
-![no image here](https://ivanlee23.github.io/Unit3/images/homesofar.png)
+![no image here](https://ivanlee23.github.io/Unit3/Images/homesofar.png)
