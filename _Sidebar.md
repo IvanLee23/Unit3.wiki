@@ -9,3 +9,5 @@
 * [May 11](https://github.com/IvanLee23/Unit3/wiki/May-11)
 * [May 13](https://github.com/IvanLee23/Unit3/wiki/May-13)
 * [May 15](https://github.com/IvanLee23/Unit3/wiki/May-15)
+* [May 19](https://github.com/IvanLee23/Unit3/wiki/May-19)
+* [May 21](https://github.com/IvanLee23/Unit3/wiki/May-21)
